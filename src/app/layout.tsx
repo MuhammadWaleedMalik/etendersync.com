@@ -9,7 +9,9 @@ import { ToastProvider } from "@/context/ToastContext";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "eTenderSync | Government Tenders and Private Bids",
+  icons: {"icon":"/livecattleauct.ico"},
+
+  title: "livecattleauct",
   description:
     "eTenderSync is your ultimate platform for finding and managing government tenders and private bids. Connect with suppliers and buyers seamlessly.",
 };
